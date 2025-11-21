@@ -1,11 +1,11 @@
 plugins {
     id("java")
-    id("fabric-loom") version("1.8.10")
-    kotlin("jvm") version ("1.9.23")
+    id("fabric-loom") version("1.13-SNAPSHOT")
+    kotlin("jvm") version ("2.2.21")
 }
 
 group = "org.example"
-version = "2.0.3"
+version = "2.1.0"
 
 java {
     toolchain {
@@ -24,6 +24,7 @@ repositories {
     maven(url = "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/")
     maven("https://maven.impactdev.net/repository/development/")
     maven("https://oss.sonatype.org/content/repositories/snapshots")
+    maven("https://repo.minebench.de")
 }
 
 dependencies {
@@ -38,7 +39,7 @@ dependencies {
     modImplementation(fabricApi.module("fabric-networking-api-v1", "0.104.0+1.21.1"))
 
     // Cobblemon
-    modImplementation("com.cobblemon:fabric:1.6.0+1.21.1")
+    modImplementation("com.cobblemon:fabric:1.7.0+1.21.1-SNAPSHOT")
 
     // Impactor Economy API
     modImplementation("net.impactdev.impactor.api:economy:5.3.0")

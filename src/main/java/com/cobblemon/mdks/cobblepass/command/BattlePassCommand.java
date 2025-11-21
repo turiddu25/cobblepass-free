@@ -308,7 +308,7 @@ public class BattlePassCommand extends BaseCommand {
                 .with(DataComponents.HIDE_ADDITIONAL_TOOLTIP, Unit.INSTANCE)
                 .build();
 
-        ItemStack premiumDisplay = pass.isPremium() ? new ItemStack(PokeBalls.INSTANCE.getMASTER_BALL().item()) : new ItemStack(PokeBalls.INSTANCE.getPREMIER_BALL().item());
+        ItemStack premiumDisplay = pass.isPremium() ? new ItemStack(PokeBalls.getMasterBall().item()) : new ItemStack(PokeBalls.getPremierBall().item());
         List<Component> premiumLore = new ArrayList<>();
         if (pass.isPremium()) {
             premiumLore.add(Component.literal("§aYou have the Premium Pass!"));
@@ -348,8 +348,8 @@ public class BattlePassCommand extends BaseCommand {
                     .set(0, 0, xpInfoButton)
                     .set(0, 4, infoButton)
                     .set(0, 8, premiumButton)
-                    .set(2, 0, GooeyButton.builder().display(new ItemStack(PokeBalls.INSTANCE.getPREMIER_BALL().item())).with(DataComponents.CUSTOM_NAME, Component.literal("§aFree Rewards")).build())
-                    .set(4, 0, GooeyButton.builder().display(new ItemStack(PokeBalls.INSTANCE.getMASTER_BALL().item())).with(DataComponents.CUSTOM_NAME, Component.literal("§6Premium Rewards")).build())
+                    .set(2, 0, GooeyButton.builder().display(new ItemStack(PokeBalls.getPremierBall().item())).with(DataComponents.CUSTOM_NAME, Component.literal("§aFree Rewards")).build())
+                    .set(4, 0, GooeyButton.builder().display(new ItemStack(PokeBalls.getMasterBall().item())).with(DataComponents.CUSTOM_NAME, Component.literal("§6Premium Rewards")).build())
                     .build();
 
             int startLevel = (pageNum * buttonsPerPage) + 1;
